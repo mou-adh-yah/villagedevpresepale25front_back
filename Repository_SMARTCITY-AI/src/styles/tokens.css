@@ -1,0 +1,51 @@
+:root {
+  /* Palette principale inspirée des maquettes Le Village Résistant */
+  --cream-50: #fffdf8;
+  --cream-100: #faf5e8;
+  --cream-200: #f2e8d2;
+  --cream-300: #e5d6b8;
+
+  --forest-950: #0a331e;
+  --forest-900: #0f4c2e;
+  --forest-800: #165e3a;
+  --forest-700: #1f7448;
+  --forest-600: #2e8c54;
+  --forest-100: #e6f4e8;
+  --lime-300: #b8e986;
+  --lime-500: #4fa93c;
+
+  --terracotta-500: #ec6d18;
+  --terracotta-600: #d6550a;
+  --terracotta-700: #af4206;
+  --terracotta-100: #fff0e5;
+
+  --slate-900: #1a2820;
+  --slate-700: #394b40;
+  --slate-500: #5c6e63;
+  --border-soft: #dfd4bc;
+
+  --gauge-autonomy: #1b6b41;
+  --gauge-budget: #e67e22;
+  --gauge-ecology: #4ca638;
+  --gauge-inclusion: #2577a8;
+
+  --danger-bg: #fdecea;
+  --danger-text: #a4281b;
+  --danger-border: #efb6b0;
+
+  --success-bg: #e8f6ea;
+  --success-text: #165b33;
+  --success-border: #a5d8b2;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 4px 12px rgba(15, 76, 46, 0.08);
+  --shadow-md: 0 10px 28px rgba(15, 76, 46, 0.12);
+  --shadow-lg: 0 18px 42px rgba(15, 76, 46, 0.16);
+}

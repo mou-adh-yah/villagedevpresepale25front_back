@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "simulation": {
+    "initial": 50,
+    "min": 0,
+    "max": 100,
+    "applyOnce": true,
+    "resetOnReplay": true
+  },
+  "scenarios": [
+    {
+      "id": "materiel-v1",
+      "title": "Matériel",
+      "context": "Le collège doit équiper une salle informatique avec un parc vieillissant et un budget limité.",
+      "choices": [
+        {
+          "id": "materiel-achat-neuf-v1",
+          "label": "Acheter des appareils neufs",
+          "deltas": {
+            "autonomy": 0,
+            "budget": -25,
+            "ecology": -15,
+            "inclusion": 10
+          },
+          "explanation": "Le matériel neuf facilite l’accès aux outils récents, mais coûte cher et demande de nouvelles ressources. Les habitudes et les fournisseurs restent les mêmes.",
+          "nextAction": "Comparer les garanties, la réparabilité et la compatibilité avec les outils d’accessibilité avant de commander."
+        },
+        {
+          "id": "materiel-test-linux-v1",
+          "label": "Tester Linux sur un appareil",
+          "deltas": {
+            "autonomy": 15,
+            "budget": -5,
+            "ecology": 10,
+            "inclusion": 5
+          },
+          "explanation": "Un pilote donne plus de contrôle et prolonge la vie du poste. La préparation et la prise en main mobilisent une petite part du budget.",
+          "nextAction": "Tester le Wi-Fi, l’impression et la navigation au clavier sur un poste avec un groupe d’élèves."
+        },
+        {
+          "id": "materiel-reemploi-v1",
+          "label": "Réemployer les anciens appareils",
+          "deltas": {
+            "autonomy": 5,
+            "budget": 10,
+            "ecology": 20,
+            "inclusion": 5
+          },
+          "explanation": "La remise en service évite des achats et des déchets, rend davantage de postes disponibles et développe les compétences de maintenance.",
+          "nextAction": "Inventorier les postes et vérifier mémoire, stockage et état des batteries avant de choisir un premier lot."
+        }
+      ]
+    },
+    {
+      "id": "licences-v1",
+      "title": "Licences",
+      "context": "Les licences de la suite bureautique arrivent à échéance. Les classes doivent continuer à échanger leurs documents.",
+      "choices": [
+        {
+          "id": "licences-renouvellement-v1",
+          "label": "Renouveler la suite actuelle",
+          "deltas": {
+            "autonomy": -10,
+            "budget": -15,
+            "ecology": 0,
+            "inclusion": 5
+          },
+          "explanation": "Les élèves gardent leurs repères, mais le coût du renouvellement et la dépendance à l’éditeur augmentent.",
+          "nextAction": "Recenser les fonctionnalités effectivement utilisées avant de renouveler."
+        },
+        {
+          "id": "licences-suite-libre-v1",
+          "label": "Tester une suite libre",
+          "deltas": {
+            "autonomy": 15,
+            "budget": 10,
+            "ecology": 0,
+            "inclusion": 5
+          },
+          "explanation": "La suite libre réduit le coût de licence et donne davantage de contrôle sur les formats et les outils disponibles pour les élèves.",
+          "nextAction": "Tester des documents représentatifs et vérifier leur mise en page et leur lisibilité avec un lecteur d’écran."
+        },
+        {
+          "id": "licences-cohabitation-v1",
+          "label": "Faire cohabiter les deux suites",
+          "deltas": {
+            "autonomy": 5,
+            "budget": -5,
+            "ecology": 0,
+            "inclusion": 10
+          },
+          "explanation": "Les élèves peuvent choisir leur outil pendant la transition. Le suivi de deux suites demande du temps et de l’accompagnement.",
+          "nextAction": "Préparer une fiche de conversion et définir les formats d’échange communs."
+        }
+      ]
+    },
+    {
+      "id": "plateforme-v1",
+      "title": "Plateforme",
+      "context": "Le collège utilise une plateforme unique pour partager les cours. L’équipe veut pouvoir récupérer les contenus et changer d’outil si nécessaire.",
+      "choices": [
+        {
+          "id": "plateforme-conservation-v1",
+          "label": "Conserver la plateforme unique",
+          "deltas": {
+            "autonomy": -10,
+            "budget": 0,
+            "ecology": 0,
+            "inclusion": 5
+          },
+          "explanation": "Une interface familière facilite l’accès aux cours et ne coûte rien de plus à court terme. Les possibilités de changement restent limitées.",
+          "nextAction": "Repérer où sont stockés les cours et vérifier les options d’export disponibles."
+        },
+        {
+          "id": "plateforme-interoperabilite-v1",
+          "label": "Tester une solution interopérable",
+          "deltas": {
+            "autonomy": 15,
+            "budget": -5,
+            "ecology": 0,
+            "inclusion": 5
+          },
+          "explanation": "Une solution compatible avec des formats ouverts facilite les échanges et élargit les possibilités d’accès. Le pilote demande du temps et des ressources.",
+          "nextAction": "Importer un cours de démonstration et vérifier les principales tâches avec un petit groupe."
+        },
+        {
+          "id": "plateforme-export-v1",
+          "label": "Tester l’export avant toute migration",
+          "deltas": {
+            "autonomy": 10,
+            "budget": 5,
+            "ecology": 0,
+            "inclusion": 0
+          },
+          "explanation": "La vérification des exports réduit le risque de reprise manuelle et laisse plus de liberté pour décider de la suite. L’accès quotidien reste identique.",
+          "nextAction": "Exporter un cours fictif, ouvrir les fichiers et noter les éléments manquants."
+        }
+      ]
+    }
+  ]
+}

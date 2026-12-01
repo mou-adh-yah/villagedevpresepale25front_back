@@ -1,0 +1,89 @@
+[
+  {
+    "request": {
+      "method": "GET",
+      "path": "/api/experiences"
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "items": [
+          {
+            "id": "4cffbd66-c15d-4c48-bbc5-f75afc080923",
+            "schoolName": "Collège Carbonari",
+            "theme": "reuse",
+            "body": "Nous avons remis en service douze ordinateurs pour la salle informatique.",
+            "createdAt": "2026-12-01T09:00:00.000Z"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "request": {
+      "method": "POST",
+      "path": "/api/experiences",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "schoolName": "Collège Carbonari",
+        "theme": "reuse",
+        "body": "Nous avons remis en service douze ordinateurs pour la salle informatique."
+      }
+    },
+    "response": {
+      "status": 201,
+      "body": {
+        "id": "4cffbd66-c15d-4c48-bbc5-f75afc080923",
+        "status": "pending"
+      }
+    }
+  },
+  {
+    "request": {
+      "method": "GET",
+      "path": "/api/admin/experiences",
+      "headers": {
+        "Authorization": "Bearer <access_token>"
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "items": [
+          {
+            "id": "4cffbd66-c15d-4c48-bbc5-f75afc080923",
+            "schoolName": "Collège Carbonari",
+            "theme": "reuse",
+            "body": "Nous avons remis en service douze ordinateurs pour la salle informatique.",
+            "createdAt": "2026-12-01T09:00:00.000Z",
+            "status": "pending",
+            "reviewedAt": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "request": {
+      "method": "PATCH",
+      "path": "/api/admin/experiences/4cffbd66-c15d-4c48-bbc5-f75afc080923",
+      "headers": {
+        "Authorization": "Bearer <access_token>",
+        "Content-Type": "application/json"
+      },
+      "body": {
+        "status": "approved"
+      }
+    },
+    "response": {
+      "status": 200,
+      "body": {
+        "id": "4cffbd66-c15d-4c48-bbc5-f75afc080923",
+        "status": "approved",
+        "reviewedAt": "2026-12-01T10:00:00.000Z"
+      }
+    }
+  }
+]

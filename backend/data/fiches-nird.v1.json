@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "nird-reemploi-v1",
+      "theme": "reuse",
+      "title": "Réemploi",
+      "summary": "Prolonger la durée de vie du matériel en l’adaptant aux usages de l’établissement.",
+      "actions": [
+        "Inventorier les appareils et les besoins par salle.",
+        "Réparer ou réaffecter quelques postes et vérifier qu’ils répondent aux usages.",
+        "Effacer les données résiduelles avant tout transfert."
+      ],
+      "check": "Compter les équipements remis en service et recueillir les retours des élèves."
+    },
+    {
+      "id": "nird-logiciels-libres-v1",
+      "theme": "open_source",
+      "title": "Logiciels libres",
+      "summary": "Choisir des logiciels que l’établissement peut utiliser, étudier, adapter et partager selon leur licence.",
+      "actions": [
+        "Identifier un usage à tester et choisir un outil libre compatible.",
+        "Ouvrir des fichiers de cours représentatifs et vérifier les outils d’accessibilité.",
+        "Préparer une fiche de prise en main et organiser un pilote."
+      ],
+      "check": "Vérifier que les élèves peuvent terminer la même tâche et partager le résultat dans un format ouvert."
+    },
+    {
+      "id": "nird-donnees-v1",
+      "theme": "data",
+      "title": "Données",
+      "summary": "Garder la maîtrise des données en sachant où elles sont stockées et comment les récupérer.",
+      "actions": [
+        "Cartographier les données et les personnes qui y ont accès.",
+        "Tester un export et sa restauration avec des données fictives.",
+        "Limiter les données collectées à celles nécessaires au service."
+      ],
+      "check": "Vérifier que les fichiers exportés peuvent être rouverts et que les accès correspondent aux besoins."
+    }
+  ]
+}
